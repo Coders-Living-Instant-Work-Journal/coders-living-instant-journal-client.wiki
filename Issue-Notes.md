@@ -1,44 +1,49 @@
 [Home](https://github.com/Coders-Living-Instant-Work-Journal/coders-living-instant-work-journal/wiki)
 
 ## Current Issues
-- (S) Basic Server Setup
-- (S) Connecting MongoDB & Mongoose
-- (S) Create
-- (S) Read
-- (S) Update
-- (S) Delete
+- [ ] (S) Basic Server Setup
+- [ ] (S) Connecting MongoDB & Mongoose
+- [ ] (S) Create
+- [ ] (S) Read
+- [ ] (S) Update
+- [ ] (S) Delete
   - CRUD is for users and user entries
 
 ## Server Journal Entry CRUD
-- Validate Command Package
+- [ ] Validate Command Package
 
 ## User Creation & Authentication (S) 
-- (S) User Signup / Creation
+- [ ] (S) User Signup / Creation
   - Route
   - Model
-- (S) User Sign-in
+- [ ] (S) User Sign-in
   - Route
-- (S) User Sign-out
+- [ ] (S) User Sign-out
   - Route
-- (S) Access Token / Auth
+- [ ] (S) Access Token / Auth
   - Middleware
-- (S) Password
+- [ ] (S) Password
   - Add to User Model
   - Encrypt
   - Sign-in compare hash
 
 ## Email API
+- [ ] Setup API
 
 
 ## Client API (C) 
-- (C) Create commands / prompts (CRUD, sign-ups/ins/outs)
-- (C) Create POST route to server for commands
-- (C) Validate commands to execute prompts
-- (C) Encrypt password
-- (C) Package up command/user input object
+- [ ] (C) Create commands / prompts (CRUD, sign-ups/ins/outs)
+- [ ] (C) Create POST route to server for commands
+- [ ] (C) Validate commands to execute prompts
+- [ ] (C) Encrypt password
+- [ ] (C) Package up command/user input object  
+
 _stretch_
-- (C) Additional commands
+- [ ] (C) Additional commands
   - configure
-    - email default
-    - email frequency
-    - email category
+    - [ ] email default
+    - [ ] email frequency
+    - [ ] email category
+    - [ ] email time of delivery
+    - [ ] email now (specify date range)
+    - [ ] email multiple configs
