@@ -35,7 +35,7 @@
 - [ ] (S) Setup API
 - [ ] (S) Create Plaint Text Email
 
-## Client API (C) 
+## Client APP (C) 
 - [ ] (C) Create commands / prompts (CRUD, sign-ups/ins/outs)
 - [ ] (C) Create POST route to server for commands
 - [ ] (C) Validate commands to execute prompts
