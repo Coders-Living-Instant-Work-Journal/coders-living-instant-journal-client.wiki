@@ -9,7 +9,7 @@
 - Delete
 
 ## Server Journal Entry CRUD
-
+- Validate Command Package
 
 ## User Creation & Authentication (S) 
 - (S) User Signup / Creation
@@ -36,3 +36,6 @@
 ## Client API (C) 
 - (C) Create commands / prompts
 - (C) Create post route to server for commands
+- (C) Validate commands to execute prompts
+- (C) Encrypt password
+- (C) Package up command/user input object
