@@ -11,6 +11,10 @@
 
 ## Server Journal Entry CRUD
 - [ ] Validate Command Package
+- [ ] Create User Model
+  - [ ] Email (to start)
+  - [ ] Password
+  - [ ] Email config (switch)
 
 ## User Creation & Authentication (S) 
 - [ ] (S) User Signup / Creation
@@ -27,9 +31,9 @@
   - Encrypt
   - Sign-in compare hash
 
-## Email API
-- [ ] Setup API
-
+## Email API & Host
+- [ ] (S) Setup API
+- [ ] (S) Create Plaint Text Email
 
 ## Client API (C) 
 - [ ] (C) Create commands / prompts (CRUD, sign-ups/ins/outs)
