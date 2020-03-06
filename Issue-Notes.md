@@ -1,12 +1,12 @@
 [Home](https://github.com/Coders-Living-Instant-Work-Journal/coders-living-instant-work-journal/wiki)
 
 ## Current Issues
-- [ ] (S) Basic Server Setup
-- [ ] (S) Connecting MongoDB & Mongoose
-- [ ] (S) Create
-- [ ] (S) Read
-- [ ] (S) Update
-- [ ] (S) Delete
+- [x] (S) Basic Server Setup
+- [x] (S) Connecting MongoDB & Mongoose
+- [x] (S) Create
+- [x] (S) Read
+- [x] (S) Update
+- [x] (S) Delete
   - CRUD is for users and user entries
 
 ## Server Journal Entry CRUD
