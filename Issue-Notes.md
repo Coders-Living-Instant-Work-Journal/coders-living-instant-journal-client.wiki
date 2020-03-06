@@ -14,7 +14,7 @@
 - [ ] Create User Model
   - [ ] Email (to start)
   - [ ] Password
-  - [ ] Email config (switch)
+  - [ ] Email config (stretch)
 
 ## User Creation & Authentication (S) 
 - [ ] (S) User Signup / Creation
