@@ -2,11 +2,12 @@
 
 ## Current Issues
 - (S) Basic Server Setup
-- Connecting MongoDB & Mongoose
-- Create
-- Read
-- Update
-- Delete
+- (S) Connecting MongoDB & Mongoose
+- (S) Create
+- (S) Read
+- (S) Update
+- (S) Delete
+ - CRUD for users and user entries
 
 ## Server Journal Entry CRUD
 - Validate Command Package
