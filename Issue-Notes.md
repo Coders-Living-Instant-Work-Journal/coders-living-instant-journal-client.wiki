@@ -7,7 +7,7 @@
 - (S) Read
 - (S) Update
 - (S) Delete
- - CRUD for users and user entries
+  - CRUD is for users and user entries
 
 ## Server Journal Entry CRUD
 - Validate Command Package
@@ -31,8 +31,14 @@
 
 
 ## Client API (C) 
-- (C) Create commands / prompts
-- (C) Create post route to server for commands
+- (C) Create commands / prompts (CRUD, sign-ups/ins/outs)
+- (C) Create POST route to server for commands
 - (C) Validate commands to execute prompts
 - (C) Encrypt password
 - (C) Package up command/user input object
+_stretch_
+- (C) Additional commands
+  - configure
+    - email default
+    - email frequency
+    - email category
