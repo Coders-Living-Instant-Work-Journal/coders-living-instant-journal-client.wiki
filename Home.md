@@ -1,1 +1,2 @@
-Welcome to the coders-living-instant-work-journal wiki!
+# Table of Contents
+
