@@ -1,0 +1,7 @@
+
+# Useful Links
+- Team documents link
+  - [# Final JS 401 - CLIJ](https://docs.google.com/document/d/1NmuKIt6nxMEUx0ywoFM8uCVrfcxZl1xHSX_kuEQM3gE/edit?pli=1)
+  - [Front End](https://docs.google.com/document/d/1KgDnHGSGmfx6y80OBilmt8-h36WyZd5HPxswWt9um7I/edit?pli=1)
+  - [CLIJ DB Diagram](https://www.lucidchart.com/documents/edit/3bfeba6f-9c7d-470b-b02c-b9cf9e716541/0_0?shared=true)
+  - [CLIJ remo whiteboard front end screenshot](https://drive.google.com/file/d/16E53fm5AAHDoparM77qZmlzPOVfbdmPz/view?usp=sharing)
